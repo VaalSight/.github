@@ -4,8 +4,8 @@ Open-source home of **VaalSight**, a pure-Rust (`0` external crates), `0%` idle 
 
 - **Website & Interactive Simulator:** [vaalsight.github.io/VaalSight](https://vaalsight.github.io/VaalSight/)
 - **Source Repository:** [VaalSight/VaalSight](https://github.com/VaalSight/VaalSight)
-- **Downloads (`v1.0.0`):** [Latest Release, SHA-256 & SLSA L3 Provenance](https://github.com/VaalSight/VaalSight/releases/latest)
-- **Platforms:** Windows 10/11 x64 (**Stable**, `949.5 KB`) · Linux / Steam Deck x64 (**Beta**, `661.3 KB`) · macOS Apple Silicon (**Preview**, `574.3 KB`)
+- **Downloads (`v1.0.1`):** [Latest Release, SHA-256 & SLSA L3 Provenance](https://github.com/VaalSight/VaalSight/releases/latest)
+- **Platforms:** Windows 10/11 x64 (**Stable**, `933.5 KB`) · Linux / Steam Deck x64 (**Beta**, `667.4 KB`) · macOS Apple Silicon (**Preview**, `574.3 KB`)
 - **Principles:** Strict `1 key = 1 action`, read-only `Client.txt`, zero memory reading, zero `POESESSID`, SLSA Build Level 3 provenance, and CycloneDX 1.5 SBOM.
 
 ![VaalSight Command Deck](https://raw.githubusercontent.com/VaalSight/VaalSight/main/assets/screenshots/deck_home.png)
